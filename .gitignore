@@ -1,0 +1,18 @@
+# n8n Execution Logs & Private Dumps
+*execution*.json
+*output*.json
+*response*.json
+data_dumps/
+
+# Environment variables / Local Secrets
+.env
+*.env
+secrets.txt
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Optional: If you back up locally running scripts or modules
+node_modules/
+npm-debug.log*
